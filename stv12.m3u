@@ -1,10 +1,47 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mohammedan%20SC%20vs%20Chattogram%20City%20FC.jpg" group-title="Football", Mohammedan SC vs Chattogram City FC - SM IPTV Live
-https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Jazira%20vs%20Al-Dhafra.jpg" group-title="Football", Al-Jazira vs Al-Dhafra - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel14.flv
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/PWD%20SC%20vs%20Bashundhara%20Kings.jpg" group-title="Football", PWD SC vs Bashundhara Kings - SM IPTV Live
-https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Jazira%20vs%20Al-Dhafra.jpg" group-title="Football", Al-Jazira vs Al-Dhafra - SD STREAM
+http://193.47.62.41/hls/JUJUJUA.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dhaka%20Wanderers%20Club%20vs%20Bangladesh%20Police%20FC.jpg" group-title="Football", Dhaka Wanderers Club vs Bangladesh Police FC - SM IPTV Live
-https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Jazira%20vs%20Al-Dhafra.jpg" group-title="Football", Al-Jazira vs Al-Dhafra - FHD STREAM
+https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Jazira%20vs%20Al-Dhafra.jpg" group-title="Football", Al-Jazira vs Al-Dhafra - HD STREAM [BK[
+https://live2.zktsva.app/live/289650.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ONE%20vs%20ONE.jpg" group-title="Mixed Martial Arts", ONE vs ONE - ONE PPV - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ONE%20vs%20ONE.jpg" group-title="Mixed Martial Arts", ONE vs ONE - ONE FIGHT - AQ
+https://fastly.live.brightcove.com/1870589077269940904/ap-northeast-1/6195549636001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoidTBzYTJxLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjE5NTU0OTYzNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MTk1NTQ5NjM2MDAxIl0sImp0aSI6IjE4NzA1ODkwNzcyNjk5NDA5MDQifQ.lXj1GmSg6qP5Vr089nM3lEvwAspkJUicfhIX0htOsRk/playlist-hls.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ONE%20vs%20ONE.jpg" group-title="Mixed Martial Arts", ONE vs ONE - BEIN SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al%20Ittifaq%20vs%20A%27ali.jpg" group-title="Football", Al Ittifaq vs A'ali - BAHRAIN SPORTS
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al%20Ittifaq%20vs%20A%27ali.jpg" group-title="Football", Al Ittifaq vs A'ali - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel17.flv
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al%20Ittifaq%20vs%20A%27ali.jpg" group-title="Football", Al Ittifaq vs A'ali - SD STREAM
+http://193.47.62.41/hls/NJNJNJ.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Manama%20vs%20Al%20Najma.jpg" group-title="Football", Manama vs Al Najma - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel13.flv
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Manama%20vs%20Al%20Najma.jpg" group-title="Football", Manama vs Al Najma - SD STREAM
+http://193.47.62.41/hls/NJNJNJA.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Shabab%20Al-Ahli%20Dubai%20vs%20Al-Wahda%20FC.jpg" group-title="Football", Shabab Al-Ahli Dubai vs Al-Wahda FC - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel20.flv
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Shabab%20Al-Ahli%20Dubai%20vs%20Al-Wahda%20FC.jpg" group-title="Football", Shabab Al-Ahli Dubai vs Al-Wahda FC - SD STREAM
+http://193.47.62.41/hls/JUJUJUA.m3u8
